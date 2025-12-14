@@ -1,0 +1,54 @@
+Hypothesis 2:
+Hypothesis 2 was obtained by training the model on the entire training set for 2epochs.
+
+The size of the validation set: 47333
+Validating: 100%|██████████| 1480/1480 [10:26<00:00,  2.36it/s]Average Validation Loss: 0.0151
+
+--- Validation Report ---
+Macro F1 Score: 0.9942
+
+Classification Report:
+                    precision    recall  f1-score   support
+
+    Class 0 (Real)       0.98      0.99      0.99      2512
+Class 1 (RealDist)       0.99      0.99      0.99     10049
+    Class 2 (Fake)       1.00      1.00      1.00      6954
+Class 3 (FakeDist)       1.00      1.00      1.00     27818
+
+          accuracy                           1.00     47333
+         macro avg       0.99      1.00      0.99     47333
+      weighted avg       1.00      1.00      1.00     47333
+
+Confusion Matrix:
+[[ 2487    23     2     0]
+ [   30  9988     0    31]
+ [   11     0  6943     0]
+ [    6    43     1 27768]]
+-------------------------------------------------
+Hypothesis 3:
+Hypothesis 3 was obtained by training the model on the misclassfied examples from Hypothesis 2 for 8 epochs.
+The size of the validation set: 47333
+Validating: 100%|██████████| 1480/1480 [10:09<00:00,  2.43it/s]
+Average Validation Loss: 0.0155
+
+--- Validation Report ---
+Macro F1 Score: 0.9935
+
+Classification Report:
+                    precision    recall  f1-score   support
+
+    Class 0 (Real)       0.98      0.99      0.99      2512
+Class 1 (RealDist)       0.99      1.00      0.99     10049
+    Class 2 (Fake)       1.00      1.00      1.00      6954
+Class 3 (FakeDist)       1.00      1.00      1.00     27818
+
+          accuracy                           1.00     47333
+         macro avg       0.99      1.00      0.99     47333
+      weighted avg       1.00      1.00      1.00     47333
+
+Confusion Matrix:
+[[ 2487    24     1     0]
+ [   24 10017     0     8]
+ [   19     0  6935     0]
+ [    5   104     1 27708]]
+-------------------------

@@ -1,0 +1,4 @@
+Ablation Study on Model Architectures
+1> Objective: 
+To get rid of the AASIST backend and replace it with a more lighweight architecture
+to see if it is able to classify based on the gender.
